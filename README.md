@@ -195,5 +195,6 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0007-reverse-integer/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 <!---LeetCode Topics End-->
