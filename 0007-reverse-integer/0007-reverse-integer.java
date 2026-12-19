@@ -1,25 +1,22 @@
 class Solution {
     public int reverse(int x) {
-        int reverseX = 0;
-
-        while (x != 0) {
-            int temp = x % 10;
+        int ans = 0;
+        while(x != 0) {
+            int temp = 0;
+            temp = x % 10;
             x = x / 10;
 
-            // Check overflow before multiplication
-            if (reverseX > Integer.MAX_VALUE / 10 ||
-                (reverseX == Integer.MAX_VALUE / 10 && temp > 7)) {
+            // Check for positive overflow before multiplying by 10
+            if (ans > Integer.MAX_VALUE / 10 || (ans == Integer.MAX_VALUE / 10 && temp > 7)) {
                 return 0;
             }
-
-            if (reverseX < Integer.MIN_VALUE / 10 ||
-                (reverseX == Integer.MIN_VALUE / 10 && temp < -8)) {
+            // Check for negative overflow before multiplying by 10
+            if (ans < Integer.MIN_VALUE / 10 || (ans == Integer.MIN_VALUE / 10 && temp < -8)) {
                 return 0;
             }
-
-            reverseX = (reverseX * 10) + temp;
+            
+            ans = (ans * 10) + temp;           
         }
-
-        return reverseX;
+        return ans;
     }
 }
