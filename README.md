@@ -11,6 +11,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 | [0015-3sum](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0015-3sum/) | Medium |
 | [0056-merge-intervals](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0057-insert-interval/) | Medium |
+| [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
 | [0217-contains-duplicate](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0436-find-right-interval](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0436-find-right-interval/) | Medium |
@@ -197,5 +198,26 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0009-palindrome-number/) | Easy |
+| [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
