@@ -176,6 +176,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 | [0024-swap-nodes-in-pairs](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0143-reorder-list](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0143-reorder-list/) | Medium |
+| [0509-fibonacci-number](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0509-fibonacci-number/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -199,6 +200,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 | [0007-reverse-integer](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0009-palindrome-number/) | Easy |
 | [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
+| [0509-fibonacci-number](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0509-fibonacci-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -220,4 +222,12 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
