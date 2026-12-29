@@ -9,6 +9,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 | [0001-two-sum](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0015-3sum](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0015-3sum/) | Medium |
+| [0053-maximum-subarray](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0057-insert-interval/) | Medium |
 | [0204-count-primes](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0204-count-primes/) | Medium |
@@ -194,6 +195,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0053-maximum-subarray](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0053-maximum-subarray/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -225,6 +227,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0053-maximum-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
