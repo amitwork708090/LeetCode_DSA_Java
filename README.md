@@ -8,6 +8,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 | ------- | ------- |
 | [0001-two-sum](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0011-container-with-most-water](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0015-3sum/) | Medium |
 | [0053-maximum-subarray](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0056-merge-intervals/) | Medium |
@@ -52,6 +53,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0125-valid-palindrome/) | Easy |
 | [0143-reorder-list](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0143-reorder-list/) | Medium |
@@ -71,6 +73,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0011-container-with-most-water/) | Medium |
 | [0502-ipo](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0502-ipo/) | Hard |
 | [0680-valid-palindrome-ii](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [1405-longest-happy-string](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/1405-longest-happy-string/) | Medium |
