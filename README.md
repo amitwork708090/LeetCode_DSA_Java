@@ -53,6 +53,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0125-valid-palindrome/) | Easy |
@@ -64,6 +65,7 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0125-valid-palindrome](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0344-reverse-string/) | Easy |
@@ -230,10 +232,15 @@ LeetCode solutions in Java | Data Structures &amp; Algorithms
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0053-maximum-subarray](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0053-maximum-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0509-fibonacci-number/) | Easy |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/amitwork708090/LeetCode_DSA_Java/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
